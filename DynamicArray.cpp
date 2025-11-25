@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 
+//动态数组示例
 class DynamicArray 
 {
     private:
